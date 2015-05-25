@@ -3,5 +3,6 @@
 Some relevant topics to get you started:
 
 * [[User Management|user-management]] 
+* [[Configuration Setup|configuration-setup]] 
 
 

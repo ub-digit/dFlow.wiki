@@ -9,7 +9,7 @@ Deploy via Capistrano kan ske från en lokal utvecklingmaskin, eller direkt frå
 # Förbered filer
 ## Skapa katalogen /apps
     sudo mkdir /apps
-    sudo chown <användarnamn> /apps
+    sudo chown [användarnamn] /apps
 
 ## Gå till hemkatalogen
 
@@ -33,11 +33,11 @@ Kopiera filen config/deploy.yml.sample till config/deploy.yml
     cp config/deploy.yml.sample config/deploy.yml
 
 Öppna config/deploy.yml och gör följande ändringar:
-    host: localhost <ifall deploy sker från en annan dator än produktionsservern, ange serverns hostnamn>
-    user: <användarnamn>
-    port: <SSH port, 22 är default>
-    path: <Sökväg till appen, lämna oförändrad som "/apps/dFlow" för att följa denna dokumentation>
-    nvm_path: "/home/<användarnamn>/.nvm/versions/node/v6.3.1/bin/"
+    host: localhost (ifall deploy sker från en annan dator än produktionsservern, ange serverns hostnamn)  
+    user: [användarnamn]  
+    port: (SSH port, 22 är default)  
+    path: (Sökväg till appen, lämna oförändrad som "/apps/dFlow" för att följa denna dokumentation)  
+    nvm_path: "/home/[användarnamn]/.nvm/versions/node/v6.3.1/bin/"  
 
 ## Skapa Capistrano mappstruktur
 
@@ -51,7 +51,7 @@ Kopiera filen config/deploy.yml.sample till config/deploy.yml
 
 2. Öppna config/database.yml och gör följande ändringar under delen som heter 'production':
  1. Byt ut värdet för nyckeln 'database' till databasnamnet för dFlow (enligt instruktion dflow_production).
- 2. Byt ut värdet för nyckeln 'username' till användarnamnet för databaskopplingen (enligt instruktion <användarnamn>)
+ 2. Byt ut värdet för nyckeln 'username' till användarnamnet för databaskopplingen (enligt instruktion [användarnamn])
  3. Byt ut värdet för nyckeln 'password' till lösenordet för angiven användare (enligt instruktion: tomt)
 
 3. Kopiera filen till app-katalogen

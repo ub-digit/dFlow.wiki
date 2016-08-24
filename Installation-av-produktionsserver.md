@@ -104,6 +104,10 @@ Installera extension som behövs för att köra postgres via rails
 
     sudo apt-get install redis-server
 
+## Installera ImageMagick
+
+    sudo apt-get install imagemagick
+
 ##Installera Apache
 
     sudo apt-get install apache2

@@ -31,10 +31,10 @@ Kopiera filen config/deploy.yml.sample till config/deploy.yml
     cp config/deploy.yml.sample config/deploy.yml
 
 Öppna config/deploy.yml och gör följande ändringar:
-    host: localhost <ifall deploy sker från en annan dator än produktionsservern, ange serverns hostnamn>
-    user: <användarnamn>
-    port: <SSH port, 22 är default>
-    path: <Sökväg till appen, lämna oförändrad som "/apps/dFile" för att följa denna dokumentation>
+    host: localhost (ifall deploy sker från en annan dator än produktionsservern, ange serverns hostnamn)  
+    user: [användarnamn]  
+    port: (SSH port, 22 är default)  
+    path: (Sökväg till appen, lämna oförändrad som "/apps/dFile" för att följa denna dokumentation)  
 
 ## Skapa Capistrano mappstruktur
 

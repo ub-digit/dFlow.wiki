@@ -62,7 +62,7 @@ Kopiera filen config/deploy.yml.sample till config/deploy.yml
 
 1. Kopiera filen config/config_full.yml.sample till config/config_full.yml
 
-    cp config/config_full.yml.sample config/config_full.yml``
+    ``cp config/config_full.yml.sample config/config_full.yml``
 
 3. Kopiera filen till app-katalogen
 
